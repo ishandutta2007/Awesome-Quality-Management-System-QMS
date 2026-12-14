@@ -58,9 +58,9 @@ The **global QMS market** is estimated at **$12–15 billion (2024)**, growing a
 
 ## 🌟 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page. Star counts fetched December 2024.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page. Stars_Counts fetched December 2024.*
 
-| Project | ⭐ Stars | License | Description | Key Standards | Best For |
+| Project | ⭐ GitHub_Stars | License | Description | Key Standards | Best For |
 |---------|---------|---------|-------------|---------------|----------|
 | **[frappe/erpnext](https://github.com/frappe/erpnext)** | <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="Stars"/></a> | GPL-3.0 | Full ERP with **native Quality Inspections, Quality Action (CAPA), Quality Procedures, Lot Traceability** linked to PO, WO, stock receipts. 15k+ companies deployed. | ISO 9001, IATF 16949 (via modules) | Manufacturers wanting QMS *inside* an ERP—not standalone; already on Frappe/ERPNext |
 | **[senrecep/qms](https://github.com/senrecep/qms)** | <a href="https://github.com/senrecep/qms/stargazers"><img src="https://img.shields.io/github/stars/senrecep/qms?style=social&color=white" alt="Stars"/></a> | MIT | **Document control + CAR/CAPA** built to ISO 9001. Multi-level approval, controlled distribution w/ read-confirmation, revision control, RBAC, SSE/Redis notifications, 8-step CAR workflow, Docker Compose (PostgreSQL + Redis). | ISO 9001 | Orgs needing self-hosted document control & CAPA with modern stack (Go + Vue) |
@@ -71,7 +71,7 @@ The **global QMS market** is estimated at **$12–15 billion (2024)**, growing a
 | **[Enterprise-DNA-OS/quality-management-for-claude-code](https://github.com/Enterprise-DNA-OS/quality-management-for-claude-code)** | <a href="https://github.com/Enterprise-DNA-OS/quality-management-for-claude-code/stargazers"><img src="https://img.shields.io/github/stars/Enterprise-DNA-OS/quality-management-for-claude-code?style=social&color=white" alt="Stars"/></a> | MIT | QMS as **PostgreSQL database + CLI** for Claude Code. 25 CLI commands, 29 slash recipes. **Explicitly not validated** for pharma/medtech. | ISO 9001 (framework only) | Developers experimenting with QMS-as-code via AI assistants |
 | **[Tidepool qmsOS](https://www.tidepool.org/blog/tidepools-open-source-qms-gets-iso-13485-certified)** | *(Not a GitHub repo — Jira/Confluence blueprint)* | Custom | **ISO 13485:2016 certified** QMS blueprint for SaMD. Built on Google Workspace, Jira, Confluence, Slack. Clause-by-clause mapping to ISO 13485 & IMDRF SaMD N23. TÜV SÜD audited. | **ISO 13485:2016 (certified)** | SaMD startups wanting a **certified, agile-compatible template**—requires existing Atlassian/Google stack |
 
-> **📌 Additional Notable Projects** (lower star count or niche focus):
+> **📌 Additional Notable Projects** (lower Stars_Count or niche focus):
 > - **OpenRegulatory/compliance-docs** — Markdown templates for ISO 13485, MDR technical documentation
 > - **medtech-quality/iso-13485-checklist** — Audit checklists as code
 > - **quality-gurus/qms-templates** — Document templates for ISO 9001/13485
@@ -97,7 +97,7 @@ The **global QMS market** is estimated at **$12–15 billion (2024)**, growing a
 - **SaaS pricing varies significantly**: Qualio starts at $25K/year; Greenlight Guru estimated at $30K+/year with 3-year contracts. Implementation fees (20–50% of first-year subscription) are often separate.
 - **OpenQMS is a generator, not a QMS platform**: It produces documentation scaffolds and traceability matrices; you still need to operate the quality system, conduct audits, and maintain records.
 - **Company size estimates** are based on public filings, press releases, and industry reports (2023–2024). Private company figures are approximate.
-- **Star counts** for open-source projects are snapshots from December 2024 and will drift.
+- **Stars_Counts** for open-source projects are snapshots from December 2024 and will drift.
 
 ---
 
