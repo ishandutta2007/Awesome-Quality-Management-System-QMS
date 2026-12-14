@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing line -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for pulse rings -->
+    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6"/>
+      <stop offset="70%" style="stop-color:#a371f7;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(88,166,255,0.05)" stroke-width="0.5"/>
+    </pattern>
+    
+    <!-- Glow filter for title -->
+    <filter id="titleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Glow filter for flowing elements -->
+    <filter id="flowGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  
+  <!-- Animated flowing line (top) -->
+  <path d="M 0,40 Q 300,20 600,40 T 1200,40" 
+        fill="none" stroke="url(#flowGradient)" stroke-width="2" 
+        filter="url(#flowGlow)">
+    <animate attributeName="d" 
+             values="M 0,40 Q 300,20 600,40 T 1200,40; 
+                     M 0,40 Q 300,50 600,40 T 1200,40; 
+                     M 0,40 Q 300,20 600,40 T 1200,40"
+             dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+  </path>
+  
+  <!-- Animated flowing line (bottom) -->
+  <path d="M 0,260 Q 300,280 600,260 T 1200,260" 
+        fill="none" stroke="url(#flowGradient)" stroke-width="2" 
+        filter="url(#flowGlow)" stroke-dasharray="10,5">
+    <animate attributeName="d" 
+             values="M 0,260 Q 300,280 600,260 T 1200,260; 
+                     M 0,260 Q 300,250 600,260 T 1200,260; 
+                     M 0,260 Q 300,280 600,260 T 1200,260"
+             dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+  </path>
+  
+  <!-- Pulse rings animation (left) -->
+  <g opacity="0.6">
+    <circle cx="150" cy="150" r="10" fill="url(#pulseGradient)">
+      <animate attributeName="r" values="10;60;10" dur="3s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="3s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="150" cy="150" r="10" fill="url(#pulseGradient)">
+      <animate attributeName="r" values="10;60;10" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="150" cy="150" r="10" fill="url(#pulseGradient)">
+      <animate attributeName="r" values="10;60;10" dur="3s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="3s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+  </g>
+  
+  <!-- Pulse rings animation (right) -->
+  <g opacity="0.5">
+    <circle cx="1050" cy="150" r="10" fill="url(#pulseGradient)">
+      <animate attributeName="r" values="10;50;10" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="1050" cy="150" r="10" fill="url(#pulseGradient)">
+      <animate attributeName="r" values="10;50;10" dur="4s" repeatCount="indefinite" begin="1.5s"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="4s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <circle cx="1050" cy="150" r="10" fill="url(#pulseGradient)">
+      <animate attributeName="r" values="10;50;10" dur="4s" repeatCount="indefinite" begin="2.5s"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="4s" repeatCount="indefinite" begin="2.5s"/>
+    </circle>
+  </g>
+  
+  <!-- Floating particles -->
+  <g fill="#58a6ff" opacity="0.4">
+    <circle cx="200" cy="80" r="2">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="200;220;200" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+    </circle>
+    <circle cx="400" cy="120" r="1.5">
+      <animate attributeName="cy" values="120;100;120" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1s"/>
+      <animate attributeName="cx" values="400;380;400" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1s"/>
+    </circle>
+    <circle cx="600" cy="60" r="2.5">
+      <animate attributeName="cy" values="60;40;60" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2s"/>
+      <animate attributeName="cx" values="600;620;600" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2s"/>
+    </circle>
+    <circle cx="800" cy="100" r="1.5">
+      <animate attributeName="cy" values="100;80;100" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.5s"/>
+      <animate attributeName="cx" values="800;820;800" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.5s"/>
+    </circle>
+    <circle cx="1000" cy="70" r="2">
+      <animate attributeName="cy" values="70;50;70" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.5s"/>
+      <animate attributeName="cx" values="1000;980;1000" dur="7.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.5s"/>
+    </circle>
+  </g>
+  
+  <!-- Floating particles (secondary color) -->
+  <g fill="#a371f7" opacity="0.35">
+    <circle cx="300" cy="180" r="1.5">
+      <animate attributeName="cy" values="180;200;180" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.3s"/>
+      <animate attributeName="cx" values="300;280;300" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.3s"/>
+    </circle>
+    <circle cx="500" cy="220" r="2">
+      <animate attributeName="cy" values="220;240;220" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1s"/>
+      <animate attributeName="cx" values="500;520;500" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1s"/>
+    </circle>
+    <circle cx="700" cy="190" r="1.5">
+      <animate attributeName="cy" values="190;170;190" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.5s"/>
+      <animate attributeName="cx" values="700;680;700" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.5s"/>
+    </circle>
+    <circle cx="900" cy="210" r="2">
+      <animate attributeName="cy" values="210;230;210" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2s"/>
+      <animate attributeName="cx" values="900;920;900" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2s"/>
+    </circle>
+  </g>
+  
+  <!-- Floating particles (tertiary color) -->
+  <g fill="#f78166" opacity="0.3">
+    <circle cx="250" cy="250" r="1">
+      <animate attributeName="cy" values="250;270;250" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.5s"/>
+    </circle>
+    <circle cx="450" cy="270" r="1.5">
+      <animate attributeName="cy" values="270;250;270" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1s"/>
+    </circle>
+    <circle cx="650" cy="260" r="1">
+      <animate attributeName="cy" values="260;280;260" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.5s"/>
+    </circle>
+    <circle cx="850" cy="275" r="1.5">
+      <animate attributeName="cy" values="275;255;275" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2s"/>
+    </circle>
+    <circle cx="1050" cy="260" r="1">
+      <animate attributeName="cy" values="260;280;260" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2.5s"/>
+    </circle>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="135" 
+        font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="48" 
+        font-weight="700" 
+        fill="url(#titleGradient)" 
+        text-anchor="middle" 
+        filter="url(#titleGlow)"
+        dominant-baseline="middle">
+    Awesome QMS Ecosystem
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="185" 
+        font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="20" 
+        font-weight="400" 
+        fill="url(#subtitleGradient)" 
+        text-anchor="middle" 
+        dominant-baseline="middle">
+    Curated SaaS &amp; Open-Source Quality Management Systems for ISO 9001, ISO 13485, FDA QMSR &amp; IATF 16949
+  </text>
+  
+  <!-- Decorative accent bars - FOREGROUND -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <line x1="500" y1="210" x2="550" y2="210" stroke="#58a6ff" opacity="0.8"/>
+    <line x1="650" y1="210" x2="700" y2="210" stroke="#a371f7" opacity="0.8"/>
+  </g>
+  
+  <!-- Badge indicators - FOREGROUND -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="420" y="220" width="100" height="24" rx="12" fill="rgba(88,166,255,0.15)" stroke="#58a6ff" stroke-width="1"/>
+    <text x="470" y="237" fill="#58a6ff">ISO 9001</text>
+    
+    <rect x="530" y="220" width="110" height="24" rx="12" fill="rgba(163,113,247,0.15)" stroke="#a371f7" stroke-width="1"/>
+    <text x="585" y="237" fill="#a371f7">ISO 13485</text>
+    
+    <rect x="650" y="220" width="120" height="24" rx="12" fill="rgba(247,129,102,0.15)" stroke="#f78166" stroke-width="1"/>
+    <text x="710" y="237" fill="#f78166">FDA QMSR</text>
+    
+    <rect x="780" y="220" width="100" height="24" rx="12" fill="rgba(88,166,255,0.15)" stroke="#58a6ff" stroke-width="1"/>
+    <text x="830" y="237" fill="#58a6ff">IATF 16949</text>
+  </g>
+  
+  <!-- Animated scanning line -->
+  <line x1="0" y1="150" x2="1200" y2="150" 
+        stroke="rgba(88,166,255,0.1)" stroke-width="1" stroke-dasharray="20,10">
+    <animate attributeName="x1" values="0;1200;0" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1200;0;1200" dur="8s" repeatCount="indefinite"/>
+  </line>
+</svg>
