@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Quality-Management-System-QMS?style=flat-square&color=orange" alt="Last Commit"/>
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome"/>
   <img src="https://img.shields.io/badge/ISO-9001%20%7C%2013485%20%7C%20FDA%20QMSR%20%7C%20IATF%2016949-blue?style=flat-square" alt="Standards"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
@@ -29,6 +30,8 @@ The **global QMS market** is estimated at **$12–15 billion (2024)**, growing a
 - [🌟 Open-Source GitHub Projects](#open-source-github-projects)
 - [🤝 How to Contribute](#how-to-contribute)
 - [⚠️ Disclaimer](#disclaimer)
+- [📈 Star History](#star-history)
+- [💖 Support](#support)
 
 ---
 
@@ -95,6 +98,27 @@ The **global QMS market** is estimated at **$12–15 billion (2024)**, growing a
 - **OpenQMS is a generator, not a QMS platform**: It produces documentation scaffolds and traceability matrices; you still need to operate the quality system, conduct audits, and maintain records.
 - **Company size estimates** are based on public filings, press releases, and industry reports (2023–2024). Private company figures are approximate.
 - **Star counts** for open-source projects are snapshots from December 2024 and will drift.
+
+---
+
+## 📈 Star History
+
+<a href="https://star-history.dera.page/#ishandutta2007/Awesome-Quality-Management-System-QMS&type=date&legend=top-left"><img src="https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Quality-Management-System-QMS&type=date&legend=top-left" alt="Star History Chart"/></a>
+
+<a href="https://www.star-history.com/#ishandutta2007/Awesome-Quality-Management-System-QMS&type=date&legend=top-left"><img src="https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Quality-Management-System-QMS&type=date&legend=top-left" alt="Star History Chart"/></a>
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with colleagues in quality/regulatory roles
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance
+
+Your support keeps this resource current and valuable for the quality management community. Thank you! 🙏
 
 ---
 
